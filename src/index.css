@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #050a14;
+  color: white;
+  font-family: "Georgia", serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}

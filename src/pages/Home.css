@@ -1,0 +1,62 @@
+/* Home.css */
+.home {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0a1a33, #050a14);
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 0x 80px;
+}
+
+.hero h1 {
+  font-size: 64px;
+}
+
+.actions {
+  display: inline-flex;
+  gap: 16px;
+  justify-content: center;
+  font-size: 18px;
+
+}
+.actions :hover {
+  background: #d0d1d6;
+}
+
+
+.primary {
+  background: #5a8bff;
+  border-radius: 999px;
+  padding: 14px 28px;
+  border: none;
+  cursor: pointer;
+    font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: 0.2px;
+  
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid rgba(109, 83, 83, 0.3);
+  background: #5a8bff;
+  border-radius: 999px;
+  padding: 14px 28px;
+  cursor: pointer;
+    font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: 0.2px;
+  
+}
+
+.why {
+  text-align: center;
+}
+
+.features {
+  display: inline-flex;
+  justify-content: space-evenly;
+  gap: 24px;
+  
+}
